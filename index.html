@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Typing Speed Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <img src="assets/images/logo-large.svg" alt="Typing speed test" class="logo">
+    <div class="personal-best">
+      <img src="assets/images/icon-personal-best.svg" alt="Trophy">
+      <span>Personal best:</span> <span>100 WPM</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- Dashboard section -->
+    <div class="dashboard">
+      <!-- Left section start -->
+      <div class="stats">
+        <div class="stat-container">
+          <div class="stat-label">
+            WPM:
+          </div>
+          <div class="stat-value" id="wpm">0</div>
+        </div>
+        <div class="separator"></div>
+        <div class="stat-container">
+          <div class="stat-label">
+            Accuracy:
+          </div>
+          <div class="stat-value" id="accuracy">100%</div>
+        </div>
+        <div class="separator"></div>
+        <div class="stat-container">
+          <div class="stat-label">
+            Time:
+          </div>
+          <div class="stat-value" id="time">12s</div>
+        </div>
+      </div>
+      <!-- Left section end -->
+      <!-- Right section start -->
+      <div class="menu">
+
+        <div class="menu-item">
+          Difficulty:
+          <!-- Buttons start -->
+          <div class="menu-options">
+            <button id="easy">
+              Easy
+            </button>
+            <button id="medium">
+              Medium
+            </button>
+            <button id="hard">
+              Hard
+            </button>
+          </div>
+          <!-- Buttons end -->
+        </div>
+
+        <div class="separator"></div>
+
+        <div class="menu-item">
+          Mode:
+          <!-- Buttons start -->
+          <div class="menu-options">
+            <button>
+              Timed (60s)
+            </button>
+            <button>
+              Passage
+            </button>
+          </div>
+          <!-- Buttons end -->
+        </div>
+      </div>
+      <!-- Right section end -->
+    </div>
+    <!-- Dashboard section end -->
+
+    <!-- Passage start -->
+    <div></div>
+    <!-- Passage end -->
+     <button id="start">Start</button>
+
+     <div id="content"></div>
+
+    <!-- Footer start -->
+    <footer></footer>
+    <!-- Footer end -->
+  </main>
+
+
+
+  <!-- Passage -->
+
+  Start Typing Test
+  Or click the text and start typing
+
+  <!-- Test Complete Start -->
+
+  Test Complete!
+  Solid run. Keep pushing to beat your high score.
+
+  WPM: <!-- WPM -->
+  Accuracy: <!-- Accuracy -->
+  Characters: <!-- Correct/Incorrect -->
+
+  Go Again
+
+  <!-- Test Complete End -->
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Your Name Here</a>.
+  </div>
+</body>
+
+<script src="main.js"></script>
+
+</html>

@@ -1,0 +1,155 @@
+:root {
+  --neutral-900: hsl(0, 0%, 7%);
+  --neutral-800: hsl(0, 0%, 15%);
+  --neutral-500: hsl(240, 3%, 46%);
+  --neutral-400: hsl(240, 1%, 59%);
+  --neutral-0: hsl(0, 0%, 100%);
+
+  --blue-600: hsl(214, 100%, 55%);
+  --blue-400: hsl(210, 100%, 65%);
+
+  --red-500: hsl(354, 63%, 57%);
+
+  --green-500: hsl(140, 63%, 57%);
+
+  --yellow-400: hsl(49, 85%, 70%);
+}
+
+@font-face {
+  font-family: "Sora";
+  src: url("assets/fonts/Sora/Sora-VariableFont_wght.ttf");
+}
+
+html {
+  background-color: var(--neutral-900);
+  color: var(--neutral-0);
+  font-family: "Sora";
+  font-size: 16px;
+}
+
+body {
+  max-width: 1024px;
+  margin: auto;
+  padding: 0 16px;
+}
+
+header {
+  display: flex;
+  flex-direction: row;
+  padding: 24px 0;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  height: 34px;
+}
+
+.personal-best > img {
+  height: 14px;
+  margin-right: 4px;
+}
+
+.personal-best > span:first-of-type {
+  font-weight: 400;
+  font-size: 14px;
+  color: var(--neutral-500);
+}
+
+.personal-best > span:last-of-type {
+  font-size: 15px;
+  opacity: 80%;
+}
+
+.dashboard,
+.stats,
+.stat-container,
+.menu,
+.menu-item,
+.menu-options {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.dashboard {
+  justify-content: space-between;
+  padding-top: 24px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--neutral-500);
+  margin-bottom: 24px;
+}
+
+.stats {
+  gap: 18px;
+}
+
+.stat-container {
+  font-size: 17px;
+  gap: 10px;
+  display: flex;
+  flex-direction: row;
+}
+
+.stat-label {
+  color: var(--neutral-400);
+}
+
+.stat-value {
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.separator {
+  width: 1px;
+  height: 18px;
+  background: var(--neutral-500);
+  margin-top: 3px;
+}
+
+.menu {
+  font-size: 14px;
+  color: var(--neutral-400);
+  gap: 14px;
+}
+
+.menu-options {
+  margin-left: 12px;
+  gap: 4px;
+}
+
+.menu-options > button {
+  border-radius: 6px;
+  padding: 4px 8px;
+  background: none;
+  border: 1px solid var(--neutral-400);
+  color: var(--neutral-0);
+  cursor: pointer;
+}
+
+.menu-options > button:hover,
+.menu-options > button.mode-active {
+  border-color: var(--blue-400);
+  color: var(--blue-400);
+}
+
+.error {
+  color: var(--red-500);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.success {
+  color: var(--green-500);
+}
+
+.active {
+  background-color: var(--neutral-800);
+}
+
+#content {
+  color: var(--neutral-400);
+  font-size: 26px;
+  letter-spacing: 0.2px;
+  line-height: 36px;
+}
